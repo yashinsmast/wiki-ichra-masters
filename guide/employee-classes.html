@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Classes — ICHRA Masters Wiki</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/wiki.css" />
+</head>
+<body>
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="logo-mark">IM</div>
+        <div class="logo-text">
+          <span class="logo-title">ICHRA Masters</span>
+          <span class="logo-sub">Wiki</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle" id="sidebarToggle"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+    <div class="sidebar-search">
+      <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Search docs..." autocomplete="off" />
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-section-label">Getting Started</div>
+        <a href="../index.html" class="nav-item"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">📋 Software Manual</div>
+        <a href="../guide/software-overview.html" class="nav-item"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Platform Overview</a>
+        <a href="../guide/employer-info.html" class="nav-item nav-sub "><span class="step-badge">1</span> Employer Info</a>
+        <a href="../guide/employee-classes.html" class="nav-item nav-sub active"><span class="step-badge">2</span> Employee Classes</a>
+        <a href="../guide/employee-census.html" class="nav-item nav-sub "><span class="step-badge">3</span> Employee Census</a>
+        <a href="../guide/affordability-quotes.html" class="nav-item nav-sub "><span class="step-badge">4</span> Affordability Quotes</a>
+        <a href="../guide/employee-shop.html" class="nav-item nav-sub "><span class="step-badge">5</span> Employee Shop</a>
+        <a href="../guide/final-quote.html" class="nav-item nav-sub "><span class="step-badge">6</span> Final Quote</a>
+        <a href="../guide/ichra-filing.html" class="nav-item nav-sub "><span class="step-badge">7</span> ICHRA Filing</a>
+        <a href="../guide/enroll-employees.html" class="nav-item nav-sub "><span class="step-badge">8</span> Enroll Employees</a>
+        <a href="../guide/maintenance.html" class="nav-item nav-sub "><span class="step-badge">9</span> Maintenance &amp; Renewals</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">🎓 ICHRA School</div>
+        <a href="../school/ichra-foundation.html" class="nav-item "><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>ICHRA Foundation Guide</a>
+        <a href="../school/what-is-ichra.html" class="nav-item nav-sub "><span class="dot-badge">›</span> What is ICHRA?</a>
+        <a href="../school/evaluating-fit.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Evaluating the Fit</a>
+        <a href="../school/core-infrastructure.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Core Infrastructure</a>
+        <a href="../school/legal-tax.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Legal &amp; Tax</a>
+        <a href="../school/quoting-plan-design.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Quoting &amp; Plan Design</a>
+        <a href="../school/implementation.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Implementation</a>
+        <a href="../school/enrollment-onboarding.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Enrollment &amp; Onboarding</a>
+        <a href="../school/ongoing-maintenance.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Ongoing Maintenance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">✅ Agent Resources</div>
+        <a href="../resources/post-sale-checklist.html" class="nav-item "><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Post-Sale Checklist</a>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-footer-info">
+        <span>Insurance Masters LLC</span>
+        <a href="mailto:service@ichramasters.com">service@ichramasters.com</a>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="main-wrapper">
+    <header class="topbar">
+      <button class="mobile-menu-btn" id="mobileMenuBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      <nav class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span style="color:var(--text-xmuted)">›</span>
+        <span>Software Manual</span>
+        <span style="color:var(--text-xmuted)">›</span>
+        <span>Employee Classes</span>
+      </nav>
+      
+      <div class="topbar-search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="text" placeholder="Search the wiki (⌘K)..." id="topbarSearch" autocomplete="off" />
+      </div>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" id="themeToggle">
+          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="https://app.ichramasters.com" target="_blank" class="topbar-cta">Launch Platform →</a>
+      </div>
+    </header>
+
+    <main class="content-page">
+      <div class="page-header">
+        <div class="page-tag">📋 Software Manual</div>
+        <h1 class="page-title">Employee Classes</h1>
+        
+      </div>
+
+      <div class="content-body">
+        
+        <div class="content-section" style="margin-top: 20px;">
+            <div class="content-section-header">Employee Classes <span style="float:right; font-size: 11px; background:var(--surface); padding:2px 8px; border-radius:12px; border:1px solid var(--border-c);">Agent Action</span></div>
+            <div style="padding: 24px;"><p class="page-desc">Define how employees are grouped for ICHRA eligibility. Classes determine
+          <strong>contribution amounts</strong> and benefit rules for each segment of the employer's workforce.
+        </p>
+        <ul class="guide-list">
+          <li>Create employee classes based on the employer's workforce structure and needs</li>
+          <li>Add age band subclasses under a class if the employer wants age-based contributions</li>
+          <li>Define contribution amounts for employees and their dependents per class or subclass</li>
+        </ul>
+        <div class="callout warn">
+          <div class="c-icon">&#9888;&#65039;</div>
+          <div>
+            <div class="c-lbl">The 3:1 Rule</div>When using age band subclasses, the oldest employee's contribution
+            cannot exceed 3 times the youngest employee's contribution within the same class.
+          </div>
+        </div>
+        <div class="callout info">
+          <div class="c-icon">&#8505;&#65039;</div>
+          <div style="flex:1">
+            <div class="c-lbl">Available Class Types</div>
+            <ul
+              style="list-style:none;margin:5px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:3px 18px;font-size:10px;line-height:1.5;">
+              <li><strong>Full-Time</strong> &mdash; typically those working 30+ hrs/wk</li>
+              <li><strong>Part-Time</strong> &mdash; work fewer hours than your full-time standard</li>
+              <li><strong>Seasonal</strong> &mdash; hired for a defined short-term work period</li>
+              <li><strong>Salaried</strong> &mdash; paid a fixed amount regardless of hours worked</li>
+              <li><strong>Hourly</strong> &mdash; specifically those paid based on time worked</li>
+              <li><strong>Waiting Period</strong> &mdash; new hires not yet eligible for benefits</li>
+              <li><strong>Collective Bargaining</strong> &mdash; union-represented employees</li>
+              <li><strong>Staffing Temps</strong> &mdash; workers employed by a staffing firm</li>
+              <li><strong>Non-Resident Aliens</strong> &mdash; foreign workers with no U.S.-sourced income</li>
+              <li><strong>By Location</strong> &mdash; grouped by primary insurance rating area</li>
+              <li><strong>Combination Classes</strong> &mdash; merge any categories to form a custom group</li>
+            </ul>
+          </div>
+        </div>
+        </div>
+        </div>
+        
+      </div>
+
+      <div class="page-nav">
+        <a href="employer-info.html">← Employer Info</a>
+        <a href="employee-census.html" class="next">Employee Census →</a>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <p>© 2026 Insurance Masters LLC · 332 Edgefield Rd., North Augusta SC 29841 · Internal Agent Resource</p>
+    </footer>
+  </div>
+  <script src="../assets/search_data.js"></script>
+  <script src="../assets/wiki.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Implementation — ICHRA Masters Wiki</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/wiki.css" />
+</head>
+<body>
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="logo-mark">IM</div>
+        <div class="logo-text">
+          <span class="logo-title">ICHRA Masters</span>
+          <span class="logo-sub">Wiki</span>
+        </div>
+      </div>
+      <button class="sidebar-toggle" id="sidebarToggle"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+    <div class="sidebar-search">
+      <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Search docs..." autocomplete="off" />
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-section-label">Getting Started</div>
+        <a href="../index.html" class="nav-item"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">📋 Software Manual</div>
+        <a href="../guide/software-overview.html" class="nav-item"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Platform Overview</a>
+        <a href="../guide/employer-info.html" class="nav-item nav-sub "><span class="step-badge">1</span> Employer Info</a>
+        <a href="../guide/employee-classes.html" class="nav-item nav-sub "><span class="step-badge">2</span> Employee Classes</a>
+        <a href="../guide/employee-census.html" class="nav-item nav-sub "><span class="step-badge">3</span> Employee Census</a>
+        <a href="../guide/affordability-quotes.html" class="nav-item nav-sub "><span class="step-badge">4</span> Affordability Quotes</a>
+        <a href="../guide/employee-shop.html" class="nav-item nav-sub "><span class="step-badge">5</span> Employee Shop</a>
+        <a href="../guide/final-quote.html" class="nav-item nav-sub "><span class="step-badge">6</span> Final Quote</a>
+        <a href="../guide/ichra-filing.html" class="nav-item nav-sub "><span class="step-badge">7</span> ICHRA Filing</a>
+        <a href="../guide/enroll-employees.html" class="nav-item nav-sub "><span class="step-badge">8</span> Enroll Employees</a>
+        <a href="../guide/maintenance.html" class="nav-item nav-sub "><span class="step-badge">9</span> Maintenance &amp; Renewals</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">🎓 ICHRA School</div>
+        <a href="../school/ichra-foundation.html" class="nav-item "><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>ICHRA Foundation Guide</a>
+        <a href="../school/what-is-ichra.html" class="nav-item nav-sub "><span class="dot-badge">›</span> What is ICHRA?</a>
+        <a href="../school/evaluating-fit.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Evaluating the Fit</a>
+        <a href="../school/core-infrastructure.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Core Infrastructure</a>
+        <a href="../school/legal-tax.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Legal &amp; Tax</a>
+        <a href="../school/quoting-plan-design.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Quoting &amp; Plan Design</a>
+        <a href="../school/implementation.html" class="nav-item nav-sub active"><span class="dot-badge">›</span> Implementation</a>
+        <a href="../school/enrollment-onboarding.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Enrollment &amp; Onboarding</a>
+        <a href="../school/ongoing-maintenance.html" class="nav-item nav-sub "><span class="dot-badge">›</span> Ongoing Maintenance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">✅ Agent Resources</div>
+        <a href="../resources/post-sale-checklist.html" class="nav-item "><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Post-Sale Checklist</a>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-footer-info">
+        <span>Insurance Masters LLC</span>
+        <a href="mailto:service@ichramasters.com">service@ichramasters.com</a>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="main-wrapper">
+    <header class="topbar">
+      <button class="mobile-menu-btn" id="mobileMenuBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      <nav class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span style="color:var(--text-xmuted)">›</span>
+        <span>ICHRA School</span>
+        <span style="color:var(--text-xmuted)">›</span>
+        <span>Implementation</span>
+      </nav>
+      
+      <div class="topbar-search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="text" placeholder="Search the wiki (⌘K)..." id="topbarSearch" autocomplete="off" />
+      </div>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" id="themeToggle">
+          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="https://app.ichramasters.com" target="_blank" class="topbar-cta">Launch Platform →</a>
+      </div>
+    </header>
+
+    <main class="content-page">
+      <div class="page-header">
+        <div class="page-tag">🎓 ICHRA School</div>
+        <h1 class="page-title">Implementation</h1>
+        
+      </div>
+
+      <div class="content-body">
+        <div class="phase-banner">📁 Phase 1: Plan Setup</div>
+
+        <h3>Establishing the Plan Year</h3>
+        <p>While an ICHRA can technically begin on the first of any month, the vast majority of employers choose to
+          align their <strong>"Plan Year"</strong> with the calendar year (January 1st). This optimally coincides with
+          the ACA Individual Market Open Enrollment period, generally giving employees the broadest selection of carrier
+          plans without needing to rely strictly on a Special Enrollment Period (SEP).</p>
+
+        <h3>Drafting Legal Documents</h3>
+        <p>An ICHRA is a formal, ERISA-governed benefit plan, requiring legally binding documentation before going live:
+        </p>
+
+        <div class="card-grid-sm">
+          <div class="info-card blue">
+            <h4>📄 Adoption Agreement</h4>
+            <p>Formally dictates the employer's customized rules, defining the specific classes, allowance amounts, and
+              eligibility requirements.</p>
+          </div>
+          <div class="info-card teal">
+            <h4>📋 Wrap Document / SPD</h4>
+            <p>Must be distributed to participating employees to explain their rights, appeals processes, and the plan's
+              mechanics in plain language.</p>
+          </div>
+        </div>
+
+        <div class="phase-banner">🚀 Phase 2: Operational Launch</div>
+
+        <h3>Selecting a Reimbursement Method &amp; Money Flow</h3>
+        <p>Employers must establish how the tax-free funds will flow to the carriers:</p>
+
+        <div class="card-grid-sm">
+          <div class="info-card amber">
+            <h4>🔄 Manual Reimbursement</h4>
+            <p>Employees pay premiums out-of-pocket, submit proof to the TPA, and receive tax-free reimbursement on
+              their paycheck.</p>
+          </div>
+          <div class="info-card teal">
+            <h4>⚡ Integrated Auto-Pay</h4>
+            <p>A frictionless, "payroll-deducted" experience. The employer deposits the total monthly ICHRA budget into
+              a consolidated holding account managed by the Payment Solution. The Payment Solution then automatically
+              wires the full premium payments to each individual carrier on behalf of the employees.</p>
+          </div>
+        </div>
+
+        <div class="phase-banner">📝 ICHRA Filing</div>
+
+        <h3>ACA Employer Reporting</h3>
+        <p>Applicable Large Employers (ALEs with 50+ FTEs) must still comply with the ACA Employer Mandate. Offering an
+          ICHRA satisfies this requirement, but the offer must be properly reported to the IRS at the end of the year
+          using <strong>Form 1095-C</strong>. This filing proves to the IRS that an "affordable" offer of Minimum
+          Essential Coverage (MEC) was made, actively shielding the employer from massive Penalty A and Penalty B fines.
+        </p>
+
+        <h3>PCORI Fee</h3>
+        <p>Because an ICHRA is technically classified by the IRS as a self-insured health plan, the employer is
+          responsible for paying the annual <strong>Patient-Centered Outcomes Research Institute (PCORI) fee</strong>.
+          This is filed using <strong>IRS Form 720</strong>, typically due by <strong>July 31st</strong> of the year
+          following the end of the plan year. The fee is minor (usually a few dollars per covered life), but missing it
+          is one of the most common compliance oversights.</p>
+
+        <h3>Notice Timing Exceptions</h3>
+        <p>For employees who become eligible during the plan year, or for a newly established ICHRA where notice cannot
+          physically be given 90 days before the start of the plan year, the required notice must be provided <strong>no
+            later than the date coverage under the ICHRA can begin</strong>. This operational flexibility allows
+          employers to abandon a terrible mid-year group health renewal and pivot to an ICHRA without being forced to
+          wait three months to launch.</p>
+
+        <h3>The Ongoing 90-Day Rule</h3>
+        <p>After the initial launch year, employers must follow the standard timeline. By law, they must provide
+          eligible employees with a <strong>formal, written notice at least 90 days</strong> before the start of each
+          subsequent ICHRA plan year (typically right before the Open Enrollment Period).</p>
+      </div>
+
+      <div class="page-nav">
+        <a href="quoting-plan-design.html">← Quoting Plan Design</a>
+        <a href="enrollment-onboarding.html" class="next">Enrollment Onboarding →</a>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <p>© 2026 Insurance Masters LLC · 332 Edgefield Rd., North Augusta SC 29841 · Internal Agent Resource</p>
+    </footer>
+  </div>
+  <script src="../assets/search_data.js"></script>
+  <script src="../assets/wiki.js"></script>
+</body>
+</html>
